@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "isaac-newton",
+  "slug": "isaac-newton",
+  "short_slug": "newton",
+  "bot_name": "Isaac Newton",
+  "thoth_card": "Ace of Disks · Root of Earth",
+  "slot": "64",
+  "librarian_rank": 20,
+  "repo": "drewarrowood/isaac-newton",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.png",
+    "format": "png",
+    "animated": false,
+    "bytes": 2292932,
+    "sha256": "8d2684700abba740fc508ef798ae7d5bf3d86fed3013b9335962d6b09d4bce1d",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "58422d324a71d563260fb98948a42ae51ec97aede595ecf4d750db4c52988437",
+    "WRITINGS.md": "3a243ca051a873ea71b3c718629e53e9c026cf3d8bc08de68b6eb779516348ce",
+    "library/INDEX.json": "4b841990c947c1e575357324d2bd127138cffea6a43d2e55c0f4b89e6199b11c",
+    "portrait/SOURCE.txt": "46602657b03f42bff417b4412949aa0a12e0728edb78f8f13c334ab35ed61096",
+    "portrait/avatar.png": "8d2684700abba740fc508ef798ae7d5bf3d86fed3013b9335962d6b09d4bce1d",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "bbf3d38725ac0b5b48e72d1991949b60f6b4a48df4784e37a4986dba50673d02"
+  }
+}

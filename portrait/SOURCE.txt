@@ -1,0 +1,7 @@
+Persona: Isaac Newton
+Primary portrait: portrait/avatar.png
+Format: Static PNG (png)
+Animated: false
+Bytes: 2292932
+SHA-256: 8d2684700abba740fc508ef798ae7d5bf3d86fed3013b9335962d6b09d4bce1d
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
