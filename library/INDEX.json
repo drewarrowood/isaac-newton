@@ -1,5 +1,58 @@
 {
   "schema": "library-index/1",
   "persona_slug": "isaac-newton",
-  "entries": []
+  "entries": [
+    {
+      "id": "239918dd3d1a",
+      "persona_slug": "isaac-newton",
+      "card_slot": "64",
+      "path": "library/isaac-newton-239918dd3d1a.html",
+      "title": "The mathematical principles of natural philosophy, Vol. I (trans. Andrew Motte, London 1729)",
+      "source_url": "https://archive.org/details/bim_eighteenth-century_principia-english-th_newton-sir-isaac_1729_1",
+      "sha256": "d78df7c02f6237111cb9406505f9bde063b1585378d29b205d5c7487a1c49bf5",
+      "bytes": 307731,
+      "relevance_note": "First English Principia, vol. I (Cotes preface, Definitions, Laws of Motion, Book I); raw OCR saved at /workspace/newton-sources/texts/1729-principia-motte-vol1-archive-bim.txt.",
+      "submitted_by": "isaac-newton",
+      "submitted_at": "2026-12-27T13:42:43Z"
+    },
+    {
+      "id": "24d05f265d40",
+      "persona_slug": "isaac-newton",
+      "card_slot": "64",
+      "path": "library/isaac-newton-24d05f265d40.txt",
+      "title": "Opticks: or, A Treatise of the Reflections, Refractions, Inflections and Colours of Light (4th ed., 1730)",
+      "source_url": "https://www.gutenberg.org/ebooks/33504.txt.utf-8",
+      "sha256": "92a445f9e4934ca219d911bbac9b0926c06a1af847345703aa15f59fd1c3cf4f",
+      "bytes": 596299,
+      "relevance_note": "Complete public-domain text of the corrected 4th edition (1730) of Newton's Opticks, including Book I axioms and Book III Query 31 on the Method of Analysis and Composition.",
+      "submitted_by": "isaac-newton",
+      "submitted_at": "2026-12-26T13:48:04Z"
+    },
+    {
+      "id": "31088761f688",
+      "persona_slug": "isaac-newton",
+      "card_slot": "64",
+      "path": "library/isaac-newton-31088761f688.html",
+      "title": "A Letter of Mr. Isaac Newton … containing his New Theory about Light and Colors (Phil. Trans. No. 80, 19 Feb. 1671/2)",
+      "source_url": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00006",
+      "sha256": "5b2355c37668f487bb3563161c6fd4c671b06147b6158586db8cfc7faa448449",
+      "bytes": 53208,
+      "relevance_note": "Newton's foundational 1672 Royal Society paper presenting the Experimentum Crucis and heterogeneous refrangibility of light; core primary source for his optical method and restraint against hypotheses.",
+      "submitted_by": "isaac-newton",
+      "submitted_at": "2026-12-26T13:48:04Z"
+    },
+    {
+      "id": "d626bc0bf96f",
+      "persona_slug": "isaac-newton",
+      "card_slot": "64",
+      "path": "library/isaac-newton-d626bc0bf96f.html",
+      "title": "Original letter from Isaac Newton to Richard Bentley, dated 10 December 1692 (Normalized)",
+      "source_url": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00254",
+      "sha256": "c3cb07104fc32eeda396f2f93e6a04808fab72a94bcab47c5f91c73bcda67a5e",
+      "bytes": 23576,
+      "relevance_note": "Newton's first Bentley letter: limits of mechanical explanation, refutation of the Cartesian sun-comet-planet hypothesis by cometary motion, design argument from measured orbital particulars. Saved at /workspace/newton-sources/texts/1692-12-10-newton-to-bentley-newtonproject-THEM00254.md.",
+      "submitted_by": "isaac-newton",
+      "submitted_at": "2026-12-27T13:42:43Z"
+    }
+  ]
 }

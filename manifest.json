@@ -22,11 +22,15 @@
   "source_intake_dir": "source-intake/",
   "files": {
     "README.md": "58422d324a71d563260fb98948a42ae51ec97aede595ecf4d750db4c52988437",
-    "WRITINGS.md": "3a243ca051a873ea71b3c718629e53e9c026cf3d8bc08de68b6eb779516348ce",
-    "library/INDEX.json": "4b841990c947c1e575357324d2bd127138cffea6a43d2e55c0f4b89e6199b11c",
+    "WRITINGS.md": "8cd1c71a7c6dbd5bcb74ce9ff0a0487f60c611fd2f9f521c1155b7c5e23f5118",
+    "library/INDEX.json": "54b014d5bb74ab0e5181725bada1c63a4981eb27017b2a22793e6ca2a3147c6d",
     "portrait/SOURCE.txt": "46602657b03f42bff417b4412949aa0a12e0728edb78f8f13c334ab35ed61096",
     "portrait/avatar.png": "8d2684700abba740fc508ef798ae7d5bf3d86fed3013b9335962d6b09d4bce1d",
     "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "source-intake/README.md": "bbf3d38725ac0b5b48e72d1991949b60f6b4a48df4784e37a4986dba50673d02"
+    "source-intake/README.md": "bbf3d38725ac0b5b48e72d1991949b60f6b4a48df4784e37a4986dba50673d02",
+    "library/isaac-newton-239918dd3d1a.html": "d78df7c02f6237111cb9406505f9bde063b1585378d29b205d5c7487a1c49bf5",
+    "library/isaac-newton-24d05f265d40.txt": "92a445f9e4934ca219d911bbac9b0926c06a1af847345703aa15f59fd1c3cf4f",
+    "library/isaac-newton-31088761f688.html": "5b2355c37668f487bb3563161c6fd4c671b06147b6158586db8cfc7faa448449",
+    "library/isaac-newton-d626bc0bf96f.html": "c3cb07104fc32eeda396f2f93e6a04808fab72a94bcab47c5f91c73bcda67a5e"
   }
 }

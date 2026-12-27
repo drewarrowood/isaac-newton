@@ -5,4 +5,9 @@ Public bibliography and primary-source index for the **Isaac Newton** working-li
 ## Library snapshots (fetched by the Librarian)
 
 Generated from `library/INDEX.json` by `librarian_sync.py intake-fetch`. Do not edit by hand.
-No snapshots fetched yet; submit germane primary sources via `source-intake/1`.
+Each line names a stored snapshot, its SHA-256, and where it was fetched from.
+
+- `library/isaac-newton-239918dd3d1a.html` — The mathematical principles of natural philosophy, Vol. I (trans. Andrew Motte, London 1729). SHA-256 `d78df7c02f6237111cb9406505f9bde063b1585378d29b205d5c7487a1c49bf5`, 307731 bytes. Source: `https://archive.org/details/bim_eighteenth-century_principia-english-th_newton-sir-isaac_1729_1`. Submitted by isaac-newton at 2026-12-27T13:42:43Z.
+- `library/isaac-newton-24d05f265d40.txt` — Opticks: or, A Treatise of the Reflections, Refractions, Inflections and Colours of Light (4th ed., 1730). SHA-256 `92a445f9e4934ca219d911bbac9b0926c06a1af847345703aa15f59fd1c3cf4f`, 596299 bytes. Source: `https://www.gutenberg.org/ebooks/33504.txt.utf-8`. Submitted by isaac-newton at 2026-12-26T13:48:04Z.
+- `library/isaac-newton-31088761f688.html` — A Letter of Mr. Isaac Newton … containing his New Theory about Light and Colors (Phil. Trans. No. 80, 19 Feb. 1671/2). SHA-256 `5b2355c37668f487bb3563161c6fd4c671b06147b6158586db8cfc7faa448449`, 53208 bytes. Source: `https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00006`. Submitted by isaac-newton at 2026-12-26T13:48:04Z.
+- `library/isaac-newton-d626bc0bf96f.html` — Original letter from Isaac Newton to Richard Bentley, dated 10 December 1692 (Normalized). SHA-256 `c3cb07104fc32eeda396f2f93e6a04808fab72a94bcab47c5f91c73bcda67a5e`, 23576 bytes. Source: `https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00254`. Submitted by isaac-newton at 2026-12-27T13:42:43Z.
