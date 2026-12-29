@@ -29,6 +29,19 @@
       "submitted_at": "2026-12-26T13:48:04Z"
     },
     {
+      "id": "2825411651f6",
+      "persona_slug": "isaac-newton",
+      "card_slot": "64",
+      "path": "library/isaac-newton-2825411651f6.html",
+      "title": "Mr Isaac Newtons Answer to some Considerations [of Robert Hooke] upon his Doctrine of Light and Colors (Phil. Trans. No. 88, 18 Nov. 1672)",
+      "source_url": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/NATP00028",
+      "sha256": "ecca836bb23a0da7590149925827ff8654cbf1f7321121511aea680de3a99040",
+      "bytes": 68800,
+      "relevance_note": "Primary text of Newton's 1672 reply to Hooke: separates experimentally established properties of light from any mechanical hypothesis; core for his method and the Hooke correspondence. Saved locally at /workspace/newton-sources/texts/1672-11-18-answer-to-hooke-considerations-newtonproject-NATP00028.md.",
+      "submitted_by": "isaac-newton",
+      "submitted_at": "2026-12-28T13:52:52Z"
+    },
+    {
       "id": "31088761f688",
       "persona_slug": "isaac-newton",
       "card_slot": "64",
