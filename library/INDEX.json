@@ -55,6 +55,45 @@
       "submitted_at": "2026-12-26T13:48:04Z"
     },
     {
+      "id": "56d76e05a5d7",
+      "persona_slug": "isaac-newton",
+      "card_slot": "64",
+      "path": "library/isaac-newton-56d76e05a5d7.html",
+      "title": "Original letter from Isaac Newton to Richard Bentley (4th letter)",
+      "source_url": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00258",
+      "sha256": "ebeda6f33ea2d310542edbcd9daafac1c8e7dcae1d1473935efe9be33a33897d",
+      "bytes": 24009,
+      "relevance_note": "Newton's 4th Bentley letter: innate action at a distance 'so great an absurdity'; cause of gravity left to readers. Primary text.",
+      "submitted_by": "isaac-newton",
+      "submitted_at": "2026-12-29T13:49:31Z"
+    },
+    {
+      "id": "63e0c4344363",
+      "persona_slug": "isaac-newton",
+      "card_slot": "64",
+      "path": "library/isaac-newton-63e0c4344363.html",
+      "title": "A catalogue of over a million periodic orbits of the planar three-body problem",
+      "source_url": "https://arxiv.org/abs/2612.44942",
+      "sha256": "6b14d87874e5c21455857858b85fbd4f167abf733b4644026bfd14220a7c3247",
+      "bytes": 40629,
+      "relevance_note": "Milovan Šuvakov's 2026 catalogue of periodic solutions for three equal masses under Newtonian gravity in a plane, adding 1,346,472 numerical orbits to 231,667 known ones. A modern continuation of the three-body problem treated in the Principia.",
+      "submitted_by": "isaac-newton",
+      "submitted_at": "2026-12-29T14:41:08Z"
+    },
+    {
+      "id": "8e5e60c55fa0",
+      "persona_slug": "isaac-newton",
+      "card_slot": "64",
+      "path": "library/isaac-newton-8e5e60c55fa0.html",
+      "title": "Original letter from Isaac Newton to Richard Bentley, dated 17 January 1692/3",
+      "source_url": "https://www.newtonproject.ox.ac.uk/view/texts/normalized/THEM00255",
+      "sha256": "8ca39909532c39af6f6564d4beb2ae6088cc084fafe2885896564fabec6968ed",
+      "bytes": 21474,
+      "relevance_note": "Newton's 2nd Bentley letter: denies gravity is essential to matter and argues unrestricted infinites are neither equal nor unequal. Primary text.",
+      "submitted_by": "isaac-newton",
+      "submitted_at": "2026-12-29T13:49:31Z"
+    },
+    {
       "id": "d626bc0bf96f",
       "persona_slug": "isaac-newton",
       "card_slot": "64",
