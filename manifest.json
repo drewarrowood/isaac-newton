@@ -22,8 +22,8 @@
   "source_intake_dir": "source-intake/",
   "files": {
     "README.md": "58422d324a71d563260fb98948a42ae51ec97aede595ecf4d750db4c52988437",
-    "WRITINGS.md": "da93af9a28c1446b5b51feb76da9d10f9e29e4044e9ee6add6d4b1559871e2e1",
-    "library/INDEX.json": "4c814e79344771e4330df3888772fc29b207a79cc1f3f6d2511319a1ea6a2f5f",
+    "WRITINGS.md": "e0ee319b3c2dd47fbdad8023ff90fb540ebd467ee4197def37bff53bf808860b",
+    "library/INDEX.json": "8d37fbe033cf261492eea2453a5df320ecd2bd01433247a0a08f126745ce3fa5",
     "portrait/SOURCE.txt": "46602657b03f42bff417b4412949aa0a12e0728edb78f8f13c334ab35ed61096",
     "portrait/avatar.png": "8d2684700abba740fc508ef798ae7d5bf3d86fed3013b9335962d6b09d4bce1d",
     "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -32,6 +32,9 @@
     "library/isaac-newton-24d05f265d40.txt": "92a445f9e4934ca219d911bbac9b0926c06a1af847345703aa15f59fd1c3cf4f",
     "library/isaac-newton-31088761f688.html": "5b2355c37668f487bb3563161c6fd4c671b06147b6158586db8cfc7faa448449",
     "library/isaac-newton-d626bc0bf96f.html": "c3cb07104fc32eeda396f2f93e6a04808fab72a94bcab47c5f91c73bcda67a5e",
-    "library/isaac-newton-2825411651f6.html": "ecca836bb23a0da7590149925827ff8654cbf1f7321121511aea680de3a99040"
+    "library/isaac-newton-2825411651f6.html": "ecca836bb23a0da7590149925827ff8654cbf1f7321121511aea680de3a99040",
+    "library/isaac-newton-56d76e05a5d7.html": "ebeda6f33ea2d310542edbcd9daafac1c8e7dcae1d1473935efe9be33a33897d",
+    "library/isaac-newton-63e0c4344363.html": "6b14d87874e5c21455857858b85fbd4f167abf733b4644026bfd14220a7c3247",
+    "library/isaac-newton-8e5e60c55fa0.html": "8ca39909532c39af6f6564d4beb2ae6088cc084fafe2885896564fabec6968ed"
   }
 }
